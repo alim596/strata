@@ -1,0 +1,16 @@
+# Go
+server/bin/
+server/data/
+*.exe
+*.test
+
+# Node
+node_modules/
+web/dist/
+*.local
+
+# OS / editors
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
